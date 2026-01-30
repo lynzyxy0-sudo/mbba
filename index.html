@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBA Dashboard</title>
+
+<!-- ICON -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+    --main:#0f5f5a;
+    --bg:#f2f4f4;
+    --card:#ffffff;
+    --text:#333;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding-bottom:80px;
+    font-family:Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* ===== HEADER ===== */
+.header{
+    background:var(--main);
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.header h2{
+    margin:0;
+}
+.avatar{
+    background:white;
+    color:var(--main);
+    padding:8px 10px;
+    border-radius:50%;
+}
+
+/* ===== BANNER ===== */
+.banner{
+    position:relative;
+    background:url("https://images.unsplash.com/photo-1501594907352-04cda38ebc29") center/cover;
+    padding:35px 20px;
+    color:white;
+}
+.banner::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+.banner *{
+    position:relative;
+    z-index:1;
+}
+.banner h3{
+    margin:0;
+    font-size:20px;
+}
+.banner p{
+    margin:5px 0 0;
+    font-size:14px;
+}
+
+/* ===== INFO ===== */
+.info{
+    background:white;
+    margin:10px;
+    padding:12px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+/* ===== BUTTON UTAMA ===== */
+.main-buttons{
+    display:flex;
+    gap:10px;
+    padding:10px;
+}
+.main-btn{
+    flex:1;
+    background:var(--main);
+    color:white;
+    border:none;
+    padding:16px;
+    border-radius:10px;
+    font-size:15px;
+}
+.main-btn i{
+    margin-right:6px;
+}
+.main-btn:active{
+    transform:scale(.97);
+}
+
+/* ===== GRID MENU ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(90px,1fr));
+    gap:10px;
+    padding:10px;
+}
+.card{
+    background:var(--card);
+    border-radius:10px;
+    padding:15px 5px;
+    text-align:center;
+    font-size:13px;
+}
+.card i{
+    font-size:22px;
+    color:var(--main);
+    margin-bottom:6px;
+}
+.card:active{
+    transform:scale(.95);
+}
+
+/* ===== PROMO ===== */
+.promo{
+    margin:10px;
+    border-radius:10px;
+    padding:18px;
+    color:white;
+    background:linear-gradient(90deg,#ff4d6d,#ff7a18);
+}
+.promo h3{
+    margin:0;
+}
+.promo p{
+    margin:5px 0 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:white;
+    border-top:1px solid #ccc;
+    display:flex;
+    justify-content:space-around;
+    padding:10px 0;
+}
+.navbar i{
+    font-size:20px;
+    color:#777;
+}
+.navbar i.active{
+    color:var(--main);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h2>MBA</h2>
+    <div class="avatar">
+        <i class="fa-solid fa-headset"></i>
+    </div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <h3>Amazing Landmark</h3>
+    <p>Burj Al Arab</p>
+</div>
+
+<!-- INFO -->
+<div class="info">
+    <i class="fa-solid fa-volume-high"></i>
+    8 Undang teman untuk bergabung A2; Selamat
+</div>
+
+<!-- BUTTON -->
+<div class="main-buttons">
+    <button class="main-btn">
+        <i class="fa-solid fa-credit-card"></i> Deposito
+    </button>
+    <button class="main-btn">
+        <i class="fa-solid fa-building-columns"></i> Penarikan
+    </button>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+    <div class="card"><i class="fa-solid fa-ticket"></i><br>Kode Tunai</div>
+    <div class="card"><i class="fa-solid fa-rotate"></i><br>Roda Keberuntungan</div>
+    <div class="card"><i class="fa-solid fa-gift"></i><br>Poin Mall</div>
+    <div class="card"><i class="fa-solid fa-hand-holding-heart"></i><br>Dana Amal</div>
+    <div class="card"><i class="fa-solid fa-book"></i><br>Panduan MBA</div>
+    <div class="card"><i class="fa-solid fa-building"></i><br>Profil Perusahaan</div>
+    <div class="card"><i class="fa-solid fa-share-nodes"></i><br>Bagikan Undangan</div>
+</div>
+
+<!-- PROMO -->
+<div class="promo">
+    <h3>Telur Emas</h3>
+    <p>Keberuntungan</p>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <i class="fa-solid fa-house active"></i>
+    <i class="fa-regular fa-newspaper"></i>
+    <i class="fa-solid fa-list-check"></i>
+    <i class="fa-solid fa-users"></i>
+    <i class="fa-solid fa-user"></i>
+</div>
+
+</body>
+</html>
